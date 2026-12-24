@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mochi Payments: bán SaaS khắp thế giới, phí nói rõ từ đầu</title>
+<meta name="description" content="Lemon Squeezy dừng xử lý thanh toán ngày 31/3/2027. Mochi đang xây một Merchant of Record cho dev Việt Nam và châu Á, phí 4.5% + $0.40. Chưa chạy, đang mở danh sách chờ.">
+<link rel="canonical" href="https://mochipayments.com/">
+<link rel="alternate" hreflang="vi" href="https://mochipayments.com/">
+<link rel="alternate" hreflang="en" href="https://mochipayments.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://mochipayments.com/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mochi Payments">
+<meta property="og:url" content="https://mochipayments.com/">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Bán khắp thế giới, phí nói rõ từ đầu">
+<meta property="og:description" content="Merchant of Record cho dev Việt Nam và châu Á phải rời Lemon Squeezy trước 31/3/2027. Đang mở danh sách chờ.">
+<meta property="og:image" content="https://mochipayments.com/assets/og-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chiếc bánh mochi cắt lát theo tiền của một đơn $30: chuyển cho bạn $26.75, trước phí ngân hàng.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FF6B35">
+<!-- Waitlist: URL of the deployed Worker, and the Turnstile site key if used. With no endpoint the form says it can't send. -->
+<meta name="mochi-waitlist-endpoint" content="">
+<meta name="mochi-turnstile-sitekey" content="">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Tới nội dung chính</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#main" aria-label="Mochi Payments"><svg xmlns="http://www.w3.org/2000/svg" viewBox="223 261 578 500" aria-hidden="true" class="mark"><defs><clipPath id="hl"><path d="M150 270H513C521 271.6 530 275.4 538 277.7C607.9 296.2 663.8 365.6 663.8 433C663.8 564.2 521.2 678.9 371.5 678.9C325 678.9 288 667 251 645.5L150 645Z"/></clipPath><path id="hm" d="M772.6 466.9C750.3 374.1 641.9 270.7 513.1 270.7C353.9 270.7 247.3 412.7 247.3 492.7C247.3 536.2 288.6 569.6 346 569.6C413.9 569.6 478 521.9 506 503.1C550.5 473.2 606.9 432.8 678.9 432.8C718.4 432.8 747.8 446.1 772.6 466.9ZM235.7 531.5C250.2 561.8 289.6 590.6 345.3 590.6C414 590.6 477.5 548.4 507.7 527.3C547.2 499.8 612.3 453.5 676.3 453.5C752.5 453.5 790.3 504.3 790.3 559.1C790.3 708.4 668.5 751.7 511 751.7C353.9 751.7 233.1 708.8 233.1 559.2C233.1 549 233.9 540 235.7 531.5Z"/></defs><use href="#hm" fill="#FF6B35"/><use href="#hm" fill="#FF8957" clip-path="url(#hl)"/></svg><span>Mochi<span class="b2"> Payments</span></span></a>
+    <nav aria-label="Ngôn ngữ"><a class="lang" href="en/index.html" hreflang="en" lang="en">English</a></nav>
+    <a class="btn btn-dark btn-s" href="#waitlist">Vào danh sách chờ</a>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <h1><span>Bán khắp thế giới,</span> <span>phí nói rõ từ đầu</span></h1>
+      <p class="lede">Lemon Squeezy dừng xử lý thanh toán ngày 31/3/2027, còn Stripe Managed Payments chưa nhận seller ở Việt Nam. Mochi sẽ đứng tên bán hàng cho bạn, lo thuế ở nước người mua, rồi chuyển USD vào tài khoản USD của bạn ở ngân hàng Việt Nam.</p>
+      <p class="hero-act"><a class="btn btn-dark" href="#waitlist">Vào danh sách chờ</a></p>
+      <p class="status">Mochi chưa chạy. Tụi mình đang xây và nhận đăng ký từ bây giờ.</p>
+    </div>
+    <figure class="hero-fig">
+      <svg class="mochi" viewBox="195 215 625 550" role="img" aria-label="Chiếc bánh mochi cắt lát theo tiền của một đơn $30: chuyển cho bạn $26.75, trước phí ngân hàng.">
+      <defs><path id="hero-dome" d="M513.1 270.7C353.9 270.7 262 412 244 480C236.5 508 233.1 530 233.1 559.2C233.1 708.8 353.9 751.7 511 751.7C668.5 751.7 790.3 708.4 790.3 559.1C790.3 530 783 500 772.6 466.9C745 374 641.9 270.7 513.1 270.7Z"/><clipPath id="hero-fee"><path d="M150 0H850V357.4C775 267.4 735 240.6 677.6 240.6C609.5 240.6 549 283.9 507 312.6C477.5 332.4 414 377.5 345.6 377.5C250 377.5 190 297.4 150 217.4Z"/></clipPath><clipPath id="hero-reserve"><path d="M150 217.4C190 297.4 250 377.5 345.6 377.5C414 377.5 477.5 332.4 507 312.6C549 283.9 609.5 240.6 677.6 240.6C735 240.6 775 267.4 850 357.4V393.9C775 303.9 735 277.1 677.6 277.1C609.5 277.1 549 320.4 507 349.1C477.5 368.9 414 414 345.6 414C250 414 190 333.9 150 253.9Z"/></clipPath><clipPath id="hero-now"><path d="M150 253.9C190 333.9 250 414 345.6 414C414 414 477.5 368.9 507 349.1C549 320.4 609.5 277.1 677.6 277.1C735 277.1 775 303.9 850 393.9V900H150Z"/></clipPath></defs>
+      <g class="slice slice-fee"><use href="#hero-dome" clip-path="url(#hero-fee)"/></g>
+      <g class="slice slice-reserve"><use href="#hero-dome" clip-path="url(#hero-reserve)"/></g>
+      <g class="slice slice-now"><use href="#hero-dome" clip-path="url(#hero-now)"/></g>
+      <text class="m-amt" x="530" y="610" text-anchor="middle" data-out="now">$26.75</text>
+      <text class="m-cap" x="530" y="655" text-anchor="middle">trước phí ngân hàng</text>
+    </svg>
+      <figcaption>
+        <p class="fig-t">Một đơn $30, cắt đúng tỉ lệ</p>
+        <dl class="legend">
+          <div><dt><i class="sw sw-fee"></i>Phí Mochi</dt><dd>$1.75</dd></div>
+          <div><dt><i class="sw sw-reserve"></i>Giữ 60 ngày rồi trả bạn</dt><dd>$1.50</dd></div>
+          <div><dt><i class="sw sw-now"></i>Chuyển cho bạn, trước phí ngân hàng</dt><dd>$26.75</dd></div>
+        </dl>
+        <a href="#pricing">Xem cách tính</a>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec" id="deadline">
+  <div class="wrap">
+    <p class="days" data-days>Hạn chót: 31/3/2027</p>
+    <h2>Tới 31/3, gia hạn subscription cũng dừng</h2>
+    <p class="measure">Lemon Squeezy đã nói rõ là <a href="https://docs.lemonsqueezy.com/migration/faq">không gia hạn thêm</a>. Hãng khuyên seller <a href="https://docs.lemonsqueezy.com/migration">bắt đầu chuyển muộn nhất giữa tháng 1/2027</a>, vì cả quá trình có thể mất tới 8 tuần.</p>
+    <div class="rail">
+      <div class="rail-line" aria-hidden="true"><span class="rail-done" data-rail></span><span class="rail-today" data-today hidden>Hôm nay</span></div>
+      <ol><li><b>16/11/2026</b><span>Ngừng nhận đăng ký mới</span></li><li><b>Giữa tháng 1/2027</b><span>Muộn nhất nên bắt đầu chuyển</span></li><li><b>31/3/2027</b><span>Dừng mọi giao dịch, kể cả gia hạn</span></li></ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-tint" id="stripe">
+  <div class="wrap gap">
+    <div>
+      <h2>Stripe Managed Payments chừa mình ra</h2>
+      <p class="measure">Đây là nơi Lemon Squeezy hướng seller chuyển sang. Ở châu Á - Thái Bình Dương, Stripe <a href="https://docs.stripe.com/payments/managed-payments/eligibility">chỉ nhận doanh nghiệp</a> ở Úc, Hồng Kông, Nhật và Singapore.</p>
+      <p class="measure">Lemon Squeezy gợi ý hai hướng: <a href="https://docs.lemonsqueezy.com/migration/faq">mở pháp nhân ở nước được hỗ trợ</a>, hoặc đổi nhà cung cấp. Nếu đổi, Mochi không phải lựa chọn duy nhất: <a href="https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories">Dodo Payments</a>, <a href="https://docs.creem.io/merchant-of-record/supported-countries">Creem</a> và <a href="https://polar.sh/docs/merchant-of-record/supported-countries">Polar</a> đều ghi có nhận seller Việt Nam, và cả ba đang chạy rồi.</p>
+    </div>
+    <div class="out">
+      <h3>Không có trong danh sách</h3>
+      <ul><li>Việt Nam</li><li>Indonesia</li><li>Ấn Độ</li><li>Philippines</li><li>Thái Lan</li><li>Malaysia</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="how">
+  <div class="wrap">
+    <h2>Mochi sẽ làm việc thế nào</h2>
+    <ol class="steps"><li><h3>Chép cửa hàng sang</h3><p>Bạn dán API key của Lemon Squeezy. Mochi đọc sản phẩm, variant, mã giảm giá và khách hàng, cho bạn xem lại trước khi tạo.</p></li><li><h3>Mochi đứng tên bán</h3><p>Người mua mua từ Mochi Payments Inc. Tụi mình tính và nộp VAT, GST, sales tax ở những nơi đã đăng ký thuế, xử lý hoàn tiền và chargeback.</p></li><li><h3>Bạn nhận USD</h3><p>Mỗi tuần trả một lần, từ $50 trở lên, sau 7 ngày chờ kể từ lúc tiền về Mochi. Ở Việt Nam, tiền vào tài khoản USD của bạn tại ngân hàng trong nước. Trả bằng IDR và INR đang trong kế hoạch, còn tùy nhà cung cấp và quy định từng nước.</p></li></ol>
+    <p class="aside">Trước đơn hàng đầu tiên, tụi mình phải có đủ bốn thứ, và chưa thứ nào là chắc chắn: hợp đồng với ngân hàng thanh toán, kho giữ thẻ đạt PCI DSS Level 1, đăng ký thuế ở các thị trường mở bán, và Lemon Squeezy chấp nhận Mochi là nơi nhận dữ liệu thẻ. Xong mục nào, tụi mình email cho danh sách chờ mục đó.</p>
+  </div>
+</section>
+
+<section class="sec sec-line" id="moves">
+  <div class="wrap">
+    <h2>Cái gì chuyển được, cái gì không</h2>
+    <p class="measure">Chuyện này do luật thẻ và Lemon Squeezy quyết định, nên đi bên nào cũng gặp gần như nhau.</p>
+    <div class="moves">
+      <section><h3>Chuyển bằng API key</h3><dl><div><dt>Sản phẩm, variant, mã giảm giá, khách hàng</dt><dd>Công cụ chép của Mochi lo phần này.</dd></div></dl></section>
+      <section><h3>Chuyển được, nhưng phải xin</h3><dl><div><dt>Subscription trả bằng thẻ</dt><dd>Bạn gửi form trong <a href="https://docs.lemonsqueezy.com/migration">Settings > Migration</a> của Lemon Squeezy. Dữ liệu thẻ đi thẳng tới một bên <a href="https://docs.stripe.com/get-started/data-migrations/pan-export">đạt PCI DSS Level 1</a>, không đi qua API key và không qua tay bạn.</dd></div></dl></section>
+      <section><h3>Khách phải đăng ký lại</h3><dl><div><dt>Subscription trả bằng PayPal</dt><dd><a href="https://dodopayments.com/blogs/lemon-squeezy-shutting-down-migrate-to-dodo-payments">Không chuyển sang bên nào được</a>. Lemon Squeezy khuyên cân nhắc tắt PayPal ở checkout ngay từ bây giờ.</dd></div><div><dt>Apple Pay, Google Pay</dt><dd>Khách <a href="https://dodopayments.com/blogs/lemon-squeezy-shutting-down-migrate-to-dodo-payments">phải thêm lại thẻ</a>.</dd></div><div><dt>Cash App Pay</dt><dd>Chỉ <a href="https://docs.lemonsqueezy.com/migration">chuyển sang Stripe Managed Payments</a>.</dd></div><div><dt>Thẻ phát hành ở Ấn Độ</dt><dd>Quy định lưu thẻ của Ấn Độ <a href="https://dodopayments.com/blogs/lemon-squeezy-shutting-down-migrate-to-dodo-payments">không cho chuyển</a>.</dd></div></dl></section>
+      <section><h3>Ở lại Lemon Squeezy</h3><dl><div><dt>Lịch sử thanh toán</dt><dd>Nhớ xuất đơn hàng, khách hàng và subscription về máy trước 31/3/2027.</dd></div></dl></section>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-tint" id="pricing">
+  <div class="wrap">
+    <h2>4.5% + $0.40, tính tới đồng cuối cùng</h2>
+    <p class="measure">Nhập giá của bạn. Phần giữ lại vẫn là tiền của bạn, chỉ về trễ hơn. Ngân hàng còn thu phí chuyển tiền, mức phí tùy ngân hàng nên chưa có trong bảng.</p>
+    <div class="calc" data-calc>
+      <div>
+        <div class="calc-f" data-js hidden>
+          <div class="field"><label for="c-price">Giá bán, chưa thuế (USD)</label><input id="c-price" type="number" inputmode="decimal" min="1" max="10000" step="0.01" value="30" aria-describedby="c-err"><p class="err" id="c-err" role="alert" hidden></p></div>
+          <div class="field"><label for="c-tax">Thuế của người mua</label><select id="c-tax"><option value="0">Không thuế</option><option value="1000">10%</option><option value="1900">19% (Đức)</option><option value="2000">20% (Anh)</option></select></div>
+          <div class="field"><label for="c-fx">Nhận tiền bằng</label><select id="c-fx"><option value="0">USD (không phí đổi tiền)</option><option value="100">IDR, INR, dự kiến (1.0%)</option><option value="80">IDR, INR, dự kiến (0.8%)</option></select></div>
+        </div>
+        <div class="calc-m"><svg class="mochi" viewBox="195 215 625 550" role="img" aria-label="Chiếc bánh mochi cắt lát theo tiền của một đơn $30: chuyển cho bạn $26.75, trước phí ngân hàng.">
+      <defs><path id="calc-dome" d="M513.1 270.7C353.9 270.7 262 412 244 480C236.5 508 233.1 530 233.1 559.2C233.1 708.8 353.9 751.7 511 751.7C668.5 751.7 790.3 708.4 790.3 559.1C790.3 530 783 500 772.6 466.9C745 374 641.9 270.7 513.1 270.7Z"/><clipPath id="calc-tax"><path d="M150 0H850V260C775 170 735 143.2 677.6 143.2C609.5 143.2 549 186.5 507 215.2C477.5 235 414 280.1 345.6 280.1C250 280.1 190 200 150 120Z"/></clipPath><clipPath id="calc-fee"><path d="M150 120C190 200 250 280.1 345.6 280.1C414 280.1 477.5 235 507 215.2C549 186.5 609.5 143.2 677.6 143.2C735 143.2 775 170 850 260V357.4C775 267.4 735 240.6 677.6 240.6C609.5 240.6 549 283.9 507 312.6C477.5 332.4 414 377.5 345.6 377.5C250 377.5 190 297.4 150 217.4Z"/></clipPath><clipPath id="calc-reserve"><path d="M150 217.4C190 297.4 250 377.5 345.6 377.5C414 377.5 477.5 332.4 507 312.6C549 283.9 609.5 240.6 677.6 240.6C735 240.6 775 267.4 850 357.4V393.9C775 303.9 735 277.1 677.6 277.1C609.5 277.1 549 320.4 507 349.1C477.5 368.9 414 414 345.6 414C250 414 190 333.9 150 253.9Z"/></clipPath><clipPath id="calc-now"><path d="M150 253.9C190 333.9 250 414 345.6 414C414 414 477.5 368.9 507 349.1C549 320.4 609.5 277.1 677.6 277.1C735 277.1 775 303.9 850 393.9V900H150Z"/></clipPath></defs>
+      <g class="slice slice-tax"><use href="#calc-dome" clip-path="url(#calc-tax)"/></g>
+      <g class="slice slice-fee"><use href="#calc-dome" clip-path="url(#calc-fee)"/></g>
+      <g class="slice slice-reserve"><use href="#calc-dome" clip-path="url(#calc-reserve)"/></g>
+      <g class="slice slice-now"><use href="#calc-dome" clip-path="url(#calc-now)"/></g>
+      <text class="m-amt" x="530" y="610" text-anchor="middle" data-out="now">$26.75</text>
+      <text class="m-cap" x="530" y="655" text-anchor="middle">trước phí ngân hàng</text>
+    </svg></div>
+      </div>
+      <table class="receipt">
+        <caption>Tiền của một đơn hàng</caption>
+        <tbody>
+          <tr><th scope="row">Người mua trả</th><td data-out="total">$30.00</td></tr>
+          <tr class="k-tax"><th scope="row">Thuế Mochi nộp thay</th><td data-out="tax">$0.00</td></tr>
+          <tr class="k-fee"><th scope="row">Phí Mochi: 4.5% trên tổng tiền + $0.40</th><td data-out="fee">−$1.75</td></tr>
+          <tr class="k-reserve"><th scope="row">Giữ lại 5% trong 60 ngày</th><td data-out="reserve">−$1.50</td></tr>
+          <tr class="k-fee"><th scope="row">Mochi đổi tiền</th><td data-out="fx">$0.00</td></tr>
+          <tr class="big k-now"><th scope="row">Chuyển cho bạn ở kỳ trả tiền</th><td data-out="now">$26.75</td></tr>
+          <tr><th scope="row">Chuyển thêm sau 60 ngày</th><td data-out="later">$1.50</td></tr>
+          <tr class="sum"><th scope="row">Tổng cộng, trước phí ngân hàng</th><td data-out="received">$28.25</td></tr>
+          <tr><th scope="row">Chi phí trả cho Mochi</th><td data-out="cost">$1.75 (5.8%)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="notes"><li>Phí tính trên tổng tiền người mua trả, có cả thuế, và không hoàn lại khi refund hoặc chargeback.</li><li>Trả bằng USD thì Mochi không đổi tiền và không lấy chênh lệch. Khi bạn bán USD lấy VND, ngân hàng của bạn áp tỷ giá của họ.</li><li>Chuyển USD quốc tế có phí. Ngân hàng gửi, ngân hàng trung gian và ngân hàng của bạn đều có thể thu, mức phí tùy ngân hàng. Khoản chuyển càng nhỏ, phí chiếm phần càng lớn, nên hãy hỏi ngân hàng của bạn trước.</li><li>Trả bằng IDR và INR mới là dự kiến. Khi có, Mochi đổi theo tỷ giá thị trường (mid-market) cộng 1.0%, còn 0.8% nếu tháng trước tụi mình trả bạn từ $10,000.</li><li>Mức giữ lại thường là 5% trong 60 ngày. Tài khoản rủi ro cao hơn có thể lên tới 10% trong 90 ngày.</li><li>Mỗi chargeback tốn $15, thắng hay thua cũng vậy.</li><li>Tiền thật được làm tròn theo từng kỳ trả, có thể lệch vài cent.</li></ul>
+  </div>
+</section>
+
+<section class="sec" id="compare">
+  <div class="wrap">
+    <h2>So phí với các bên khác</h2>
+    <p class="measure">Giá công khai, tụi mình kiểm tra ngày 24/12/2026. Ví dụ là đơn $30 không thuế, chưa tính phí rút tiền. Nhớ xem lại trang gốc trước khi quyết định.</p>
+    <table class="cmp" role="table">
+      <thead role="rowgroup"><tr role="row"><td role="cell"></td><th scope="col" role="columnheader">Phí bán hàng</th><th scope="col" role="columnheader">Mua một lần, thẻ Mỹ</th><th scope="col" role="columnheader">Subscription, thẻ ngoài Mỹ</th><th scope="col" role="columnheader">Rút tiền, đổi tiền</th><th scope="col" role="columnheader">Seller Việt Nam</th></tr></thead>
+      <tbody role="rowgroup">
+        <tr role="row"><th scope="row" role="rowheader">Mochi <span class="tag">Chưa chạy</span></th><td role="cell" data-l="Phí bán hàng"><span>4.5% + $0.40</span></td><td role="cell" data-l="Mua một lần, thẻ Mỹ" class="num"><span>$1.75</span></td><td role="cell" data-l="Subscription, thẻ ngoài Mỹ" class="num"><span>$1.75</span></td><td role="cell" data-l="Rút tiền, đổi tiền"><span>Trả USD, Mochi không đổi tiền. Phí chuyển tiền tùy ngân hàng. Giữ lại 5% trong 60 ngày.</span></td><td role="cell" data-l="Seller Việt Nam"><span>Sẽ nhận</span></td></tr>
+        <tr role="row"><th scope="row" role="rowheader">Creem</th><td role="cell" data-l="Phí bán hàng"><span><a href="https://www.creem.io/pricing">3.9% + $0.40</a></span></td><td role="cell" data-l="Mua một lần, thẻ Mỹ" class="num"><span>$1.57</span></td><td role="cell" data-l="Subscription, thẻ ngoài Mỹ" class="num"><span>$1.57</span></td><td role="cell" data-l="Rút tiền, đổi tiền"><span><a href="https://docs.creem.io/merchant-of-record/supported-countries">7 EUR/USD hoặc 1% mỗi lần rút, lấy mức cao hơn</a></span></td><td role="cell" data-l="Seller Việt Nam"><span><a href="https://docs.creem.io/merchant-of-record/supported-countries">Có</a></span></td></tr>
+        <tr role="row"><th scope="row" role="rowheader">Dodo Payments</th><td role="cell" data-l="Phí bán hàng"><span><a href="https://dodopayments.com/pricing">4% + $0.40, thêm 1.5% ngoài Mỹ, thêm 0.5% subscription</a></span></td><td role="cell" data-l="Mua một lần, thẻ Mỹ" class="num"><span>$1.60</span></td><td role="cell" data-l="Subscription, thẻ ngoài Mỹ" class="num"><span>$2.20</span></td><td role="cell" data-l="Rút tiền, đổi tiền"><span><a href="https://dodopayments.com/pricing">$5 nếu rút dưới $1,000. Không ghi tỷ lệ đổi tiền.</a></span></td><td role="cell" data-l="Seller Việt Nam"><span><a href="https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories">Có</a></span></td></tr>
+        <tr role="row"><th scope="row" role="rowheader">Polar <span class="tag">Gói Starter</span></th><td role="cell" data-l="Phí bán hàng"><span><a href="https://polar.sh/docs/merchant-of-record/fees">5% + $0.50, thêm 1.5% thẻ ngoài Mỹ</a></span></td><td role="cell" data-l="Mua một lần, thẻ Mỹ" class="num"><span>$2.00</span></td><td role="cell" data-l="Subscription, thẻ ngoài Mỹ" class="num"><span>$2.45</span></td><td role="cell" data-l="Rút tiền, đổi tiền"><span><a href="https://polar.sh/resources/pricing">Phí Stripe: $2 mỗi tháng có rút, 0.25% + $0.25 mỗi lần rút, đổi tiền 1% ngoài EU</a></span></td><td role="cell" data-l="Seller Việt Nam"><span><a href="https://polar.sh/docs/merchant-of-record/supported-countries">Có</a></span></td></tr>
+        <tr role="row"><th scope="row" role="rowheader">Paddle</th><td role="cell" data-l="Phí bán hàng"><span><a href="https://www.paddle.com/pricing">5% + $0.50</a></span></td><td role="cell" data-l="Mua một lần, thẻ Mỹ" class="num"><span>$2.00</span></td><td role="cell" data-l="Subscription, thẻ ngoài Mỹ" class="num"><span>$2.00</span></td><td role="cell" data-l="Rút tiền, đổi tiền"><span><a href="https://paddle.com/support/can-i-be-paid-in-my-local-currency">Đổi tiền tới 1.5%</a></span></td><td role="cell" data-l="Seller Việt Nam"><span><a href="https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle">Không nằm trong nhóm bị loại</a></span></td></tr>
+        <tr role="row"><th scope="row" role="rowheader">Stripe Managed Payments</th><td role="cell" data-l="Phí bán hàng"><span><a href="https://support.stripe.com/questions/managed-payments-pricing">3.5% cộng phí xử lý thẻ</a>, ví dụ <a href="https://stripe.com/us/pricing">2.9% + $0.30 ở Mỹ</a></span></td><td role="cell" data-l="Mua một lần, thẻ Mỹ" class="num"><span>$2.22</span></td><td role="cell" data-l="Subscription, thẻ ngoài Mỹ" class="num"><span>Từ $2.43, chưa gồm phí thẻ quốc tế</span></td><td role="cell" data-l="Rút tiền, đổi tiền"><span>Tùy tài khoản Stripe</span></td><td role="cell" data-l="Seller Việt Nam"><span><a href="https://docs.stripe.com/payments/managed-payments/eligibility">Không</a></span></td></tr>
+      </tbody>
+    </table>
+    <p class="aside">Nói thẳng: Creem có phí bán hàng thấp hơn Mochi, và Dodo rẻ hơn khi khách mua một lần bằng thẻ Mỹ. Seller từ Lemon Squeezy qua Stripe được <a href="https://docs.lemonsqueezy.com/migration">giảm 3.5% còn 1.5% tới 1/12/2027</a>. Nếu bạn chỉ cần phí thấp nhất, cứ tính thử từng bên với số thật của mình.</p>
+  </div>
+</section>
+
+<section class="sec sec-line" id="kiba">
+  <div class="wrap kiba">
+    <img src="assets/kiba-mark.svg" width="279" height="255" alt="">
+    <div><h2>Kiba Shield canh cửa thanh toán</h2><p class="measure">Kiba Shield là bộ chống gian lận tụi mình đang tự xây. Nó sẽ chấm rủi ro mỗi lượt thanh toán trước khi trừ tiền, rồi cho qua, yêu cầu xác thực thêm với ngân hàng, hoặc chặn.</p><p class="measure">Khi Mochi đứng tên bán hàng, chargeback của mọi seller dồn về cùng một chỗ. Một cửa hàng bị quẹt thẻ trộm có thể làm khó tất cả. Vì vậy tụi mình xét duyệt seller trước, và có thể tăng mức giữ lại hoặc tạm dừng tài khoản khi chargeback vượt ngưỡng trong hợp đồng.</p><p class="measure">Kiba chưa chạy với giao dịch thật, nên chưa có con số hiệu quả nào để khoe.</p></div>
+  </div>
+</section>
+
+<section class="sec sec-dark" id="credits">
+  <div class="wrap credits">
+    <div>
+      <h2>Bán credit AI, trừ theo từng request</h2>
+      <p class="measure">Khách nạp credit trước. Mỗi lần gọi model, Mochi trừ ví một lần duy nhất, kể cả khi app của bạn gửi trùng request. Gần hết thì tự nạp, nếu khách đã bật.</p>
+      <p class="measure">Credit chưa dùng được hoàn trong 14 ngày. Credit đã dùng thì không, trừ khi luật bảo vệ người tiêu dùng nơi khách ở quy định khác.</p>
+      <noscript><p class="measure">Ví dụ: ví có 1,000 credit, một request tốn 120, còn lại 880.</p></noscript>
+    </div>
+    <div class="wallet" data-wallet hidden>
+      <h3>Ví thử, chạy ngay trên trang này</h3>
+      <p class="bal"><span>Credit còn lại</span><b data-bal>1,000</b></p>
+      <div class="meter" aria-hidden="true"><span data-meter></span></div>
+      <label class="check"><input type="checkbox" data-auto checked><span>Tự nạp 1,000 credit khi còn dưới 200</span></label>
+      <p class="wallet-b"><button type="button" class="btn btn-coral" data-run>Chạy một request (120 credit)</button><button type="button" class="btn-text" data-reset>Làm lại</button></p>
+      <ol class="log" data-log aria-live="polite" aria-relevant="additions"></ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap faq">
+    <h2>Hỏi thẳng, đáp thẳng</h2>
+    <div>
+      <details open><summary>Mochi chạy chưa?</summary><p>Chưa. Hôm nay bạn chưa thể nhận thanh toán qua Mochi. Trang này để tụi mình biết ai cần, cần gì và cần lúc nào.</p></details>
+      <details open><summary>Lỡ Mochi không kịp ngày 31/3 thì sao?</summary><p>Chuyện đó có thể xảy ra. Nếu tới 15/1/2027 bạn chưa nhận được email của tụi mình xác nhận nhận được dữ liệu thẻ từ Lemon Squeezy, hãy bắt đầu chuyển sang một bên đang chạy. Đừng để doanh thu gia hạn phụ thuộc vào lời hứa của tụi mình.</p></details>
+      <details open><summary>Tôi có nên chờ Mochi không?</summary><p>Nếu bạn đang có subscription gia hạn đều, đừng chờ. Chuyển sang bên đang chạy trước, rồi qua Mochi sau nếu thấy đáng. Nếu bạn sắp ra sản phẩm mới hoặc chưa có doanh thu định kỳ, để lại email là đủ.</p></details>
+      <details><summary>Mochi khác gì Dodo, Creem, Polar hay Paddle?</summary><p>Tụi mình muốn làm tốt ba thứ: hỗ trợ và giấy tờ thuế bằng tiếng Việt, ví credit AI có sẵn, và cho xem trọn chi phí của một đơn, gồm cả phần giữ lại và những khoản phí ngân hàng tụi mình không quyết được. Trả tiền cho seller Việt Nam thì không phải chỉ Mochi làm được, và Creem đang có phí thấp hơn. Các bên kia còn có lợi thế lớn là đã chạy thật.</p></details>
+      <details><summary>Merchant of Record là gì?</summary><p>Là bên đứng tên bán hàng trên giấy tờ. Người mua mua từ Mochi, Mochi mua quyền bán lại từ bạn. Vì vậy Mochi chịu trách nhiệm tính và nộp thuế bán hàng, còn bạn nhận một khoản tiền kèm một bảng kê.</p></details>
+      <details><summary>Có cần mở công ty Mỹ không?</summary><p>Tụi mình thiết kế để không cần. Bạn đăng ký với tư cách cá nhân hoặc công ty trong nước, qua bước xác minh danh tính và điền form thuế Mỹ: W-8BEN cho cá nhân, W-8BEN-E cho công ty ngoài Mỹ. Riêng cách trả tiền cho cá nhân ở Việt Nam, tụi mình còn đang kiểm tra.</p></details>
+      <details><summary>Sao không trả bằng VND?</summary><p>Vì quy định ngoại hối. Theo <a href="https://baochinhphu.vn/xuat-khau-dich-vu-co-duoc-nhan-tien-qua-to-chuc-trung-gian-thanh-toan-102261125105408782.htm">trả lời của Ngân hàng Nhà nước trên Báo Điện tử Chính phủ ngày 25/11/2026</a>, doanh nghiệp xuất khẩu dịch vụ phải chuyển toàn bộ ngoại tệ thu được vào tài khoản ngoại tệ tại ngân hàng được phép ở Việt Nam. Nhận về bằng VND qua trung gian thanh toán là không phù hợp. Vì vậy tụi mình dự định trả USD vào tài khoản USD của bạn, rồi bạn bán USD cho ngân hàng khi cần VND. Câu trả lời đó nói về doanh nghiệp. Trường hợp cá nhân, tụi mình còn đang kiểm tra nên chưa hứa gì. Bạn nên hỏi trước ngân hàng xem cần giấy tờ gì.</p></details>
+      <details><summary>Thuế thu nhập ở Việt Nam thì sao?</summary><p>Bạn vẫn tự kê khai và nộp. Mochi chỉ lo thuế trên đơn hàng ở nước người mua. Hiệp định thuế Mỹ - Việt ký năm 2015 chưa có hiệu lực, nên hiện chưa ai xin được mức thuế ưu đãi theo hiệp định này. Hãy hỏi kế toán cho trường hợp của bạn.</p></details>
+      <details><summary>Sao phải giữ lại 5%?</summary><p>Để có tiền hoàn cho người mua và trả chargeback đến muộn, có khi vài tuần sau khi bán. Sau 60 ngày, phần chưa dùng tới được trả về bạn.</p></details>
+      <details><summary>Khách được hoàn tiền thế nào?</summary><p>SaaS được hoàn trong 14 ngày. Credit AI đã dùng không hoàn, credit chưa dùng hoàn trong 14 ngày. Luật bảo vệ người tiêu dùng ở nơi khách sống, ví dụ quyền rút lại 14 ngày ở EU và Anh, luôn được ưu tiên.</p></details>
+      <details><summary>Đăng ký rồi có bị ràng buộc gì không?</summary><p>Không. Bạn không trả tiền, không ký gì, và Lemon Squeezy của bạn vẫn y nguyên. Ô “dự định chuyển” chỉ giúp tụi mình biết nên làm gì trước.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="join" id="waitlist">
+  <div class="wrap join-in">
+    <div class="join-copy"><h2>Vào danh sách chờ</h2><p>Mất chừng một phút. Bạn ghi càng sát, tụi mình càng biết nên làm phần nào trước.</p><p class="status">Mochi chưa chạy. Tụi mình đang xây và nhận đăng ký từ bây giờ.</p></div>
+    <form class="card" data-form method="post" novalidate>
+      <p class="req">Bắt buộc, trừ những ô ghi “không bắt buộc”.</p>
+      <div class="field" data-field="email">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required maxlength="254" aria-describedby="email-err">
+        <p class="err" id="email-err" hidden></p>
+      </div>
+      <div class="field" data-field="product_url">
+        <label for="product_url">Link sản phẩm</label>
+        <p class="hint" id="product_url-hint">Trang web, landing page hoặc app store đều được.</p><input id="product_url" name="product_url" type="text" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" required maxlength="500" aria-describedby="product_url-hint product_url-err">
+        <p class="err" id="product_url-err" hidden></p>
+      </div>
+      <div class="field" data-field="country">
+        <label for="country">Ngân hàng của bạn ở đâu</label>
+        <p class="hint" id="country-hint">Ở Việt Nam, Mochi dự định trả USD vào tài khoản USD.</p><select id="country" name="country" required aria-describedby="country-hint country-err"><option value="">Chọn một</option><option value="VN">Việt Nam</option><option value="ID">Indonesia</option><option value="IN">Ấn Độ</option><option value="PH">Philippines</option><option value="TH">Thái Lan</option><option value="MY">Malaysia</option><option value="SG">Singapore</option><option value="TW">Đài Loan</option><option value="HK">Hồng Kông</option><option value="KR">Hàn Quốc</option><option value="JP">Nhật Bản</option><option value="OTHER">Nơi khác</option></select>
+        <p class="err" id="country-err" hidden></p>
+      </div>
+      <div class="two">
+      <div class="field" data-field="provider">
+        <label for="provider">Đang thu tiền qua</label>
+        <select id="provider" name="provider" required aria-describedby="provider-err"><option value="">Chọn một</option><option value="lemon_squeezy">Lemon Squeezy</option><option value="dodo">Dodo Payments</option><option value="creem">Creem</option><option value="paddle">Paddle</option><option value="polar">Polar</option><option value="gumroad">Gumroad</option><option value="stripe">Stripe</option><option value="paypal">PayPal</option><option value="other">Bên khác</option><option value="none">Chưa thu tiền</option></select>
+        <p class="err" id="provider-err" hidden></p>
+      </div>
+      <div class="field" data-field="gmv_band">
+        <label for="gmv_band">Doanh thu mỗi tháng (USD)</label>
+        <select id="gmv_band" name="gmv_band" required aria-describedby="gmv_band-err"><option value="">Chọn một</option><option value="0">Chưa có doanh thu</option><option value="1-999">Dưới $1,000</option><option value="1000-4999">$1,000 đến $4,999</option><option value="5000-9999">$5,000 đến $9,999</option><option value="10000-49999">$10,000 đến $49,999</option><option value="50000+">Từ $50,000</option></select>
+        <p class="err" id="gmv_band-err" hidden></p>
+      </div>
+      </div>
+      <div class="two">
+      <div class="field" data-field="active_subscribers">
+        <label for="active_subscribers">Số subscription đang chạy <span class="opt">(không bắt buộc)</span></label>
+        <input id="active_subscribers" name="active_subscribers" type="text" inputmode="numeric" maxlength="9" aria-describedby="active_subscribers-err">
+        <p class="err" id="active_subscribers-err" hidden></p>
+      </div>
+      <div class="field" data-field="target_date">
+        <label for="target_date">Ngày muốn chuyển <span class="opt">(không bắt buộc)</span></label>
+        <input id="target_date" name="target_date" type="date" max="2028-12-31" aria-describedby="target_date-err">
+        <p class="err" id="target_date-err" hidden></p>
+      </div>
+      </div>
+      <div class="hp" aria-hidden="true"><label for="contact_fax">Fax</label><input id="contact_fax" name="contact_fax" type="text" tabindex="-1" autocomplete="off"></div>
+      <label class="check"><input type="checkbox" name="intent" value="1"><span>Tôi dự định chuyển doanh thu này sang Mochi khi Mochi chạy. Đây không phải cam kết. <span class="opt">(không bắt buộc)</span></span></label>
+      <div class="field" data-field="consent">
+        <label class="check"><input type="checkbox" id="consent" name="consent" value="1" required aria-describedby="consent-err"><span>Tôi đồng ý để Mochi Payments Inc. lưu thông tin trong form này và email cho tôi về việc ra mắt và chuyển đổi. Tôi có thể rút lại bất cứ lúc nào.</span></label>
+        <p class="err" id="consent-err" hidden></p>
+      </div>
+      <details class="priv"><summary>Tụi mình làm gì với thông tin này</summary><p>Mochi Payments Inc. (Delaware, Mỹ) dùng thông tin này để liên hệ với bạn và quyết định làm gì trước. Dữ liệu được lưu trên Cloudflare, có thể nằm ngoài Việt Nam. Tụi mình không bán, và không dùng cho quảng cáo. Muốn xem, sửa hoặc xóa, email <a href="mailto:hello@mochipayments.com">hello@mochipayments.com</a>.</p></details>
+      <div data-turnstile></div>
+      <div class="form-msg" data-msg role="alert" hidden></div>
+      <button class="btn btn-dark btn-w" type="submit" disabled>Vào danh sách chờ</button>
+      <noscript><p class="form-msg">Form này cần JavaScript để gửi. Bạn có thể bật JavaScript, hoặc email các thông tin trên tới <a href="mailto:hello@mochipayments.com">hello@mochipayments.com</a>.</p></noscript>
+    </form>
+    <div class="card done" data-done tabindex="-1" hidden>
+      <h3>Bạn đã vào danh sách chờ</h3>
+      <p>Đã lưu đăng ký cho <b data-done-email></b>.</p>
+      <p>Trong lúc chờ, nếu bạn đang dùng Lemon Squeezy:</p>
+      <ol><li>Xuất đơn hàng, khách hàng và subscription về máy.</li><li>Cân nhắc tắt PayPal ở checkout, vì subscription PayPal không chuyển đi đâu được.</li><li>Nếu tới 15/1/2027 chưa có email xác nhận từ tụi mình, bắt đầu chuyển sang một bên đang chạy.</li></ol>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-b"><svg xmlns="http://www.w3.org/2000/svg" viewBox="223 261 578 500" aria-hidden="true" class="mark"><defs><clipPath id="fl"><path d="M150 270H513C521 271.6 530 275.4 538 277.7C607.9 296.2 663.8 365.6 663.8 433C663.8 564.2 521.2 678.9 371.5 678.9C325 678.9 288 667 251 645.5L150 645Z"/></clipPath><path id="fm" d="M772.6 466.9C750.3 374.1 641.9 270.7 513.1 270.7C353.9 270.7 247.3 412.7 247.3 492.7C247.3 536.2 288.6 569.6 346 569.6C413.9 569.6 478 521.9 506 503.1C550.5 473.2 606.9 432.8 678.9 432.8C718.4 432.8 747.8 446.1 772.6 466.9ZM235.7 531.5C250.2 561.8 289.6 590.6 345.3 590.6C414 590.6 477.5 548.4 507.7 527.3C547.2 499.8 612.3 453.5 676.3 453.5C752.5 453.5 790.3 504.3 790.3 559.1C790.3 708.4 668.5 751.7 511 751.7C353.9 751.7 233.1 708.8 233.1 559.2C233.1 549 233.9 540 235.7 531.5Z"/></defs><use href="#fm" fill="#FF6B35"/><use href="#fm" fill="#FF8957" clip-path="url(#fl)"/></svg><span>© 2026 Mochi Payments Inc.</span> <a href="mailto:hello@mochipayments.com">hello@mochipayments.com</a> <a href="en/index.html" hreflang="en" lang="en">English</a></p>
+    <p>Mochi Payments Inc. là công ty ở Delaware, Mỹ, đang trong giai đoạn trước khi ra mắt. Mochi chưa xử lý thanh toán, không phải ngân hàng và không giữ tiền gửi. Phí và tính năng trên trang này là kế hoạch, có thể đổi trước khi ra mắt. Điều khoản ràng buộc chỉ nằm trong hợp đồng bạn ký.</p>
+    <p>Lemon Squeezy, Stripe, Dodo Payments, Creem, Polar, Paddle và các tên khác thuộc về chủ sở hữu của chúng. Mochi không liên kết với các bên này và không được họ bảo trợ. Trang này không phải tư vấn thuế hay pháp lý. Kiba Shield là sản phẩm của Mochi Payments Inc.</p>
+  </div>
+</footer>
+<script type="application/json" id="strings">{"days":["Lemon Squeezy đã dừng xử lý thanh toán","Hôm nay là ngày cuối","Còn 1 ngày","Còn 2 ngày"],"summary":["Còn 1 chỗ cần sửa.","Còn 2 chỗ cần sửa."],"errors":{"email":"Nhập email đúng dạng ten@congty.com.","product_url":"Nhập link sản phẩm, ví dụ myapp.com.","country":"Chọn nơi mở tài khoản ngân hàng của bạn.","provider":"Chọn bên bạn đang dùng, hoặc “Chưa thu tiền”.","gmv_band":"Chọn mức doanh thu gần nhất.","active_subscribers":"Nhập một số nguyên từ 0 đến 1,000,000.","target_date":"Chọn một ngày từ hôm nay đến hết năm 2028.","consent":"Cần bạn đồng ý thì tụi mình mới được lưu thông tin và email cho bạn.","config":"Chưa gửi được: form chưa nối với máy chủ. Thông tin của bạn chưa được lưu ở đâu cả. Hãy email \u003ca href=\"mailto:hello@mochipayments.com\">hello@mochipayments.com\u003c/a>.","network":"Chưa gửi được: không kết nối được máy chủ. Thông tin vẫn còn trong form, kiểm tra mạng rồi bấm gửi lại.","rate":"Chưa gửi được: có quá nhiều lượt gửi từ mạng của bạn. Đợi một phút rồi bấm gửi lại.","captcha":"Chưa gửi được: bước kiểm tra chống bot chưa xong. Làm xong bước đó rồi bấm gửi lại.","server":"Chưa gửi được: máy chủ gặp lỗi và chưa lưu thông tin. Bấm gửi lại sau ít phút, hoặc email \u003ca href=\"mailto:hello@mochipayments.com\">hello@mochipayments.com\u003c/a>."},"sending":"Đang gửi…","submit":"Vào danh sách chờ","bad":"Nhập giá từ $1 đến $10,000.","log":{"start":"Khách nạp 1,000 credit","use":"Trừ 120 credit","top":"Tự nạp 1,000 credit","no":"Từ chối: không đủ credit, ví giữ nguyên"},"version":"2026-12-24","inside":"trước phí ngân hàng"}</script>
+<script src="calc.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

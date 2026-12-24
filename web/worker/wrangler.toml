@@ -1,0 +1,27 @@
+# Needs Wrangler 4.36 or later for the rate limit binding.
+# 1. wrangler d1 create mochi-waitlist, then paste its id below
+# 2. wrangler d1 execute mochi-waitlist --remote --file=schema.sql
+# 3. Optional bot check: wrangler secret put TURNSTILE_SECRET
+# 4. wrangler deploy
+# 5. WAITLIST_ENDPOINT=<worker URL>/api/waitlist TURNSTILE_SITE_KEY=<key> node web/src/build.mjs
+name = "mochi-waitlist"
+main = "index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://mochipayments.com,https://www.mochipayments.com"
+TURNSTILE_HOSTNAMES = "mochipayments.com,www.mochipayments.com"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mochi-waitlist"
+# Not a real id: deploys fail until it is replaced.
+database_id = "00000000-0000-0000-0000-000000000000"
+
+# Approximate, counted per Cloudflare location.
+[[ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "1001"
+  [ratelimits.simple]
+  limit = 5
+  period = 60
