@@ -97,7 +97,7 @@
 <section class="sec" id="how">
   <div class="wrap">
     <h2>Mochi sẽ làm việc thế nào</h2>
-    <ol class="steps"><li><h3>Chép cửa hàng sang</h3><p>Bạn dán API key của Lemon Squeezy. Mochi đọc sản phẩm, variant, mã giảm giá và khách hàng, cho bạn xem lại trước khi tạo.</p></li><li><h3>Mochi đứng tên bán</h3><p>Người mua mua từ Mochi Payments Inc. Tụi mình tính và nộp VAT, GST, sales tax ở những nơi đã đăng ký thuế, xử lý hoàn tiền và chargeback.</p></li><li><h3>Bạn nhận USD</h3><p>Mỗi tuần trả một lần, từ $50 trở lên, sau 7 ngày chờ kể từ lúc tiền về Mochi. Ở Việt Nam, tiền vào tài khoản USD của bạn tại ngân hàng trong nước. Trả bằng IDR và INR đang trong kế hoạch, còn tùy nhà cung cấp và quy định từng nước.</p></li></ol>
+    <ol class="steps"><li><h3>Chép cửa hàng sang</h3><p>Bạn dán API key của Lemon Squeezy. Mochi đọc sản phẩm, variant, mã giảm giá và khách hàng, cho bạn xem lại trước khi tạo.</p></li><li><h3>Mochi đứng tên bán</h3><p>Người mua mua từ Mochi Payments Inc. Tụi mình tính và nộp VAT, GST, sales tax ở những nơi đã đăng ký thuế, xử lý hoàn tiền và chargeback.</p></li><li><h3>Bạn nhận USD</h3><p>Mỗi tháng trả một lần, từ $50 trở lên, gồm các khoản đã qua 7 ngày chờ kể từ lúc tiền về Mochi. Khoản nào chưa đủ 7 ngày thì sang kỳ tháng sau. Ở Việt Nam, tiền vào tài khoản USD của bạn tại ngân hàng trong nước. Trả bằng IDR và INR đang trong kế hoạch, còn tùy nhà cung cấp và quy định từng nước.</p></li></ol>
     <p class="aside">Trước đơn hàng đầu tiên, tụi mình phải có đủ bốn thứ, và chưa thứ nào là chắc chắn: hợp đồng với ngân hàng thanh toán, kho giữ thẻ đạt PCI DSS Level 1, đăng ký thuế ở các thị trường mở bán, và Lemon Squeezy chấp nhận Mochi là nơi nhận dữ liệu thẻ. Xong mục nào, tụi mình email cho danh sách chờ mục đó.</p>
   </div>
 </section>
@@ -145,7 +145,7 @@
           <tr class="k-reserve"><th scope="row">Giữ lại 5% trong 60 ngày</th><td data-out="reserve">−$1.50</td></tr>
           <tr class="k-fee"><th scope="row">Mochi đổi tiền</th><td data-out="fx">$0.00</td></tr>
           <tr class="big k-now"><th scope="row">Chuyển cho bạn ở kỳ trả tiền</th><td data-out="now">$26.75</td></tr>
-          <tr><th scope="row">Chuyển thêm sau 60 ngày</th><td data-out="later">$1.50</td></tr>
+          <tr><th scope="row">Chuyển thêm ở kỳ trả sau 60 ngày</th><td data-out="later">$1.50</td></tr>
           <tr class="sum"><th scope="row">Tổng cộng, trước phí ngân hàng</th><td data-out="received">$28.25</td></tr>
           <tr><th scope="row">Chi phí trả cho Mochi</th><td data-out="cost">$1.75 (5.8%)</td></tr>
         </tbody>
@@ -212,7 +212,7 @@
       <details><summary>Có cần mở công ty Mỹ không?</summary><p>Tụi mình thiết kế để không cần. Bạn đăng ký với tư cách cá nhân hoặc công ty trong nước, qua bước xác minh danh tính và điền form thuế Mỹ: W-8BEN cho cá nhân, W-8BEN-E cho công ty ngoài Mỹ. Riêng cách trả tiền cho cá nhân ở Việt Nam, tụi mình còn đang kiểm tra.</p></details>
       <details><summary>Sao không trả bằng VND?</summary><p>Vì quy định ngoại hối. Theo <a href="https://baochinhphu.vn/xuat-khau-dich-vu-co-duoc-nhan-tien-qua-to-chuc-trung-gian-thanh-toan-102261125105408782.htm">trả lời của Ngân hàng Nhà nước trên Báo Điện tử Chính phủ ngày 25/11/2026</a>, doanh nghiệp xuất khẩu dịch vụ phải chuyển toàn bộ ngoại tệ thu được vào tài khoản ngoại tệ tại ngân hàng được phép ở Việt Nam. Nhận về bằng VND qua trung gian thanh toán là không phù hợp. Vì vậy tụi mình dự định trả USD vào tài khoản USD của bạn, rồi bạn bán USD cho ngân hàng khi cần VND. Câu trả lời đó nói về doanh nghiệp. Trường hợp cá nhân, tụi mình còn đang kiểm tra nên chưa hứa gì. Bạn nên hỏi trước ngân hàng xem cần giấy tờ gì.</p></details>
       <details><summary>Thuế thu nhập ở Việt Nam thì sao?</summary><p>Bạn vẫn tự kê khai và nộp. Mochi chỉ lo thuế trên đơn hàng ở nước người mua. Hiệp định thuế Mỹ - Việt ký năm 2015 chưa có hiệu lực, nên hiện chưa ai xin được mức thuế ưu đãi theo hiệp định này. Hãy hỏi kế toán cho trường hợp của bạn.</p></details>
-      <details><summary>Sao phải giữ lại 5%?</summary><p>Để có tiền hoàn cho người mua và trả chargeback đến muộn, có khi vài tuần sau khi bán. Sau 60 ngày, phần chưa dùng tới được trả về bạn.</p></details>
+      <details><summary>Sao phải giữ lại 5%?</summary><p>Để có tiền hoàn cho người mua và trả chargeback đến muộn, có khi vài tuần sau khi bán. Sau 60 ngày, phần chưa dùng tới được trả cho bạn ở kỳ trả tiền kế tiếp.</p></details>
       <details><summary>Khách được hoàn tiền thế nào?</summary><p>SaaS được hoàn trong 14 ngày. Credit AI đã dùng không hoàn, credit chưa dùng hoàn trong 14 ngày. Luật bảo vệ người tiêu dùng ở nơi khách sống, ví dụ quyền rút lại 14 ngày ở EU và Anh, luôn được ưu tiên.</p></details>
       <details><summary>Đăng ký rồi có bị ràng buộc gì không?</summary><p>Không. Bạn không trả tiền, không ký gì, và Lemon Squeezy của bạn vẫn y nguyên. Ô “dự định chuyển” chỉ giúp tụi mình biết nên làm gì trước.</p></details>
     </div>

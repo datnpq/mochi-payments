@@ -62,7 +62,7 @@ export const vi = {
     steps: [
       ['Chép cửa hàng sang', 'Bạn dán API key của Lemon Squeezy. Mochi đọc sản phẩm, variant, mã giảm giá và khách hàng, cho bạn xem lại trước khi tạo.'],
       ['Mochi đứng tên bán', 'Người mua mua từ Mochi Payments Inc. Tụi mình tính và nộp VAT, GST, sales tax ở những nơi đã đăng ký thuế, xử lý hoàn tiền và chargeback.'],
-      ['Bạn nhận USD', 'Mỗi tuần trả một lần, từ $50 trở lên, sau 7 ngày chờ kể từ lúc tiền về Mochi. Ở Việt Nam, tiền vào tài khoản USD của bạn tại ngân hàng trong nước. Trả bằng IDR và INR đang trong kế hoạch, còn tùy nhà cung cấp và quy định từng nước.'],
+      ['Bạn nhận USD', 'Mỗi tháng trả một lần, từ $50 trở lên, gồm các khoản đã qua 7 ngày chờ kể từ lúc tiền về Mochi. Khoản nào chưa đủ 7 ngày thì sang kỳ tháng sau. Ở Việt Nam, tiền vào tài khoản USD của bạn tại ngân hàng trong nước. Trả bằng IDR và INR đang trong kế hoạch, còn tùy nhà cung cấp và quy định từng nước.'],
     ],
     note: `Trước đơn hàng đầu tiên, tụi mình phải có đủ bốn thứ, và chưa thứ nào là chắc chắn: hợp đồng với ngân hàng thanh toán, kho giữ thẻ đạt PCI DSS Level 1, đăng ký thuế ở các thị trường mở bán, và Lemon Squeezy chấp nhận Mochi là nơi nhận dữ liệu thẻ. Xong mục nào, tụi mình email cho danh sách chờ mục đó.`,
   },
@@ -88,7 +88,7 @@ export const vi = {
     taxes: [['0', 'Không thuế'], ['1000', '10%'], ['1900', '19% (Đức)'], ['2000', '20% (Anh)']],
     fFx: 'Nhận tiền bằng', fx: [['0', 'USD (không phí đổi tiền)'], ['100', 'IDR, INR, dự kiến (1.0%)'], ['80', 'IDR, INR, dự kiến (0.8%)']],
     caption: 'Tiền của một đơn hàng',
-    rows: { total: 'Người mua trả', tax: 'Thuế Mochi nộp thay', fee: 'Phí Mochi: 4.5% trên tổng tiền + $0.40', reserve: 'Giữ lại 5% trong 60 ngày', fx: 'Mochi đổi tiền', now: 'Chuyển cho bạn ở kỳ trả tiền', later: 'Chuyển thêm sau 60 ngày', received: 'Tổng cộng, trước phí ngân hàng', cost: 'Chi phí trả cho Mochi' },
+    rows: { total: 'Người mua trả', tax: 'Thuế Mochi nộp thay', fee: 'Phí Mochi: 4.5% trên tổng tiền + $0.40', reserve: 'Giữ lại 5% trong 60 ngày', fx: 'Mochi đổi tiền', now: 'Chuyển cho bạn ở kỳ trả tiền', later: 'Chuyển thêm ở kỳ trả sau 60 ngày', received: 'Tổng cộng, trước phí ngân hàng', cost: 'Chi phí trả cho Mochi' },
     bad: 'Nhập giá từ $1 đến $10,000.',
     notes: [
       'Phí tính trên tổng tiền người mua trả, có cả thuế, và không hoàn lại khi refund hoặc chargeback.',
@@ -140,7 +140,7 @@ export const vi = {
       ['Có cần mở công ty Mỹ không?', 'Tụi mình thiết kế để không cần. Bạn đăng ký với tư cách cá nhân hoặc công ty trong nước, qua bước xác minh danh tính và điền form thuế Mỹ: W-8BEN cho cá nhân, W-8BEN-E cho công ty ngoài Mỹ. Riêng cách trả tiền cho cá nhân ở Việt Nam, tụi mình còn đang kiểm tra.'],
       ['Sao không trả bằng VND?', `Vì quy định ngoại hối. Theo ${a('sbv', 'trả lời của Ngân hàng Nhà nước trên Báo Điện tử Chính phủ ngày 25/11/2026')}, doanh nghiệp xuất khẩu dịch vụ phải chuyển toàn bộ ngoại tệ thu được vào tài khoản ngoại tệ tại ngân hàng được phép ở Việt Nam. Nhận về bằng VND qua trung gian thanh toán là không phù hợp. Vì vậy tụi mình dự định trả USD vào tài khoản USD của bạn, rồi bạn bán USD cho ngân hàng khi cần VND. Câu trả lời đó nói về doanh nghiệp. Trường hợp cá nhân, tụi mình còn đang kiểm tra nên chưa hứa gì. Bạn nên hỏi trước ngân hàng xem cần giấy tờ gì.`],
       ['Thuế thu nhập ở Việt Nam thì sao?', 'Bạn vẫn tự kê khai và nộp. Mochi chỉ lo thuế trên đơn hàng ở nước người mua. Hiệp định thuế Mỹ - Việt ký năm 2015 chưa có hiệu lực, nên hiện chưa ai xin được mức thuế ưu đãi theo hiệp định này. Hãy hỏi kế toán cho trường hợp của bạn.'],
-      ['Sao phải giữ lại 5%?', 'Để có tiền hoàn cho người mua và trả chargeback đến muộn, có khi vài tuần sau khi bán. Sau 60 ngày, phần chưa dùng tới được trả về bạn.'],
+      ['Sao phải giữ lại 5%?', 'Để có tiền hoàn cho người mua và trả chargeback đến muộn, có khi vài tuần sau khi bán. Sau 60 ngày, phần chưa dùng tới được trả cho bạn ở kỳ trả tiền kế tiếp.'],
       ['Khách được hoàn tiền thế nào?', 'SaaS được hoàn trong 14 ngày. Credit AI đã dùng không hoàn, credit chưa dùng hoàn trong 14 ngày. Luật bảo vệ người tiêu dùng ở nơi khách sống, ví dụ quyền rút lại 14 ngày ở EU và Anh, luôn được ưu tiên.'],
       ['Đăng ký rồi có bị ràng buộc gì không?', 'Không. Bạn không trả tiền, không ký gì, và Lemon Squeezy của bạn vẫn y nguyên. Ô “dự định chuyển” chỉ giúp tụi mình biết nên làm gì trước.'],
     ],
@@ -244,7 +244,7 @@ export const en = {
     steps: [
       ['Copy your store', 'Paste your Lemon Squeezy API key. Mochi reads your products, variants, discount codes and customers, and shows you everything before creating it.'],
       ['Mochi is the seller', 'Buyers purchase from Mochi Payments Inc. We calculate and pay VAT, GST and sales tax where we’re registered, and handle refunds and chargebacks.'],
-      ['You’re paid in US dollars', 'Payouts go out weekly from $50, after a 7-day wait from settlement. In Vietnam, the money goes to your USD account at a Vietnamese bank. IDR and INR payouts are planned, subject to our provider and local rules.'],
+      ['You’re paid in US dollars', 'Payouts go out once a month from $50, covering sales that settled at least 7 days earlier. Anything newer goes in the next month’s payout. In Vietnam, the money goes to your USD account at a Vietnamese bank. IDR and INR payouts are planned, subject to our provider and local rules.'],
     ],
     note: 'Before the first sale we need four things, and none of them is certain: a contract with an acquiring bank, a card vault that meets PCI DSS Level 1, tax registrations in the markets we open, and Lemon Squeezy’s agreement to send card data to Mochi. We’ll email the waitlist as each one is done.',
   },
@@ -270,7 +270,7 @@ export const en = {
     taxes: [['0', 'No tax'], ['1000', '10%'], ['1900', '19% (Germany)'], ['2000', '20% (UK)']],
     fFx: 'Get paid in', fx: [['0', 'USD (no conversion fee)'], ['100', 'IDR or INR, planned (1.0%)'], ['80', 'IDR or INR, planned (0.8%)']],
     caption: 'Where the money from one sale goes',
-    rows: { total: 'Buyer pays', tax: 'Tax Mochi pays for you', fee: 'Mochi fee: 4.5% of the total + $0.40', reserve: 'Held back, 5% for 60 days', fx: 'Conversion by Mochi', now: 'Sent to you at the next payout', later: 'Sent after 60 days', received: 'Total, before bank fees', cost: 'What you pay Mochi' },
+    rows: { total: 'Buyer pays', tax: 'Tax Mochi pays for you', fee: 'Mochi fee: 4.5% of the total + $0.40', reserve: 'Held back, 5% for 60 days', fx: 'Conversion by Mochi', now: 'Sent to you at the next payout', later: 'Sent at the next payout after 60 days', received: 'Total, before bank fees', cost: 'What you pay Mochi' },
     bad: 'Enter a price from $1 to $10,000.',
     notes: [
       'The fee is charged on everything the buyer pays, tax included, and isn’t returned on a refund or chargeback.',
@@ -322,7 +322,7 @@ export const en = {
       ['Do I need a US company?', 'We’re designing it so you don’t. You’d sign up as an individual or a local company, verify your identity, and fill in a US tax form: W-8BEN for individuals, W-8BEN-E for companies outside the US. How we can pay individuals in Vietnam is still being checked.'],
       ['Why not pay in VND?', `Foreign exchange rules. In ${a('sbv', 'an answer published in the Government’s online newspaper on November 25, 2026')} (in Vietnamese), the State Bank of Vietnam said a company that exports services must move all its foreign currency income into a foreign currency account at an authorized bank in Vietnam. Bringing it home in VND through a payment intermediary doesn’t comply. So we plan to send dollars to your USD account, and you sell them to your bank when you need VND. That answer covers companies. We’re still checking the position for individuals, so we’re not promising anything there yet. Ask your bank early which documents it needs.`],
       ['What about income tax in Vietnam?', 'You still file and pay your own. Mochi only handles tax on the sale in the buyer’s country. The US-Vietnam tax treaty signed in 2015 isn’t in force, so nobody can claim its reduced rates yet. Ask an accountant about your situation.'],
-      ['Why hold back 5%?', 'To cover refunds and chargebacks that arrive late, sometimes weeks after the sale. After 60 days, whatever hasn’t been used is paid to you.'],
+      ['Why hold back 5%?', 'To cover refunds and chargebacks that arrive late, sometimes weeks after the sale. After 60 days, whatever hasn’t been used goes out with your next payout.'],
       ['How do refunds work for my customers?', 'SaaS purchases can be refunded within 14 days. Used AI credits can’t be; unused credits can, within 14 days. Consumer law where the buyer lives always comes first, including the 14-day right of withdrawal in the EU and UK.'],
       ['Does signing up commit me to anything?', 'No. You pay nothing, sign nothing, and your Lemon Squeezy store stays as it is. The “I plan to move” box only helps us decide what to build first.'],
     ],

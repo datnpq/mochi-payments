@@ -268,7 +268,7 @@ An acquirer will probably keep a reserve from Mochi itself. That money stays in 
 
 ```mermaid
 stateDiagram-v2
-  [*] --> created: weekly run, balance debited
+  [*] --> created: monthly run, balance debited
   created --> submitted: provider accepted
   created --> failed: provider refused
   submitted --> paid: provider confirmed
@@ -278,7 +278,7 @@ stateDiagram-v2
   returned --> [*]
 ```
 
-The payout run each week takes vendors with at least US$50 available. It requires an active account, approved KYB, a valid tax form, a verified beneficiary and no block. Creating the payout and debiting the balance is one database transaction, so two runs cannot pay the same balance. The provider call follows, with the payout id as idempotency key. A timeout is resolved by asking the provider for that key. It is never resolved by creating a second payout.
+The payout run each month takes vendors with at least US$50 available. It requires an active account, approved KYB, a valid tax form, a verified beneficiary and no block. Creating the payout and debiting the balance is one database transaction, so two runs cannot pay the same balance. The provider call follows, with the payout id as idempotency key. A timeout is resolved by asking the provider for that key. It is never resolved by creating a second payout.
 
 ### 7.1 Vietnam: do not launch VND payouts to exporters yet
 

@@ -307,8 +307,8 @@ function copy(t, title) {
   h(t.moves.h); x(t.moves.p); t.moves.groups.forEach(([g, l]) => { x(`**${g}**`); list(l.map(([a, b]) => `${a}: ${b}`)); });
   h(p.h); x(p.p);
   o.push([`| ${p.caption} | $30 |`, '|---|---:|', ...[[r.total, usd(s.total)], [r.tax, usd(s.tax)], [r.fee, '−' + usd(s.fee)], [r.reserve, '−' + usd(s.reserve)], [r.fx, usd(s.fxNow)], [`**${r.now}**`, `**${usd(s.now)}**`], [r.later, usd(s.later)], [r.received, usd(s.received)], [r.cost, costPct]].map(([a, b]) => `| ${a} | ${b} |`)].join('\n'));
-  x(L('Cách tính, bằng cent: 3000 × 4.5% = 135, cộng 40 thành 175. Giữ lại 3000 × 5% = 150. Còn 3000 − 175 − 150 = 2675. Trả bằng USD nên không trừ gì thêm. Sau 60 ngày trả nốt 150, tổng cộng 2825, trước phí ngân hàng.',
-    'Working, in cents: 3000 × 4.5% = 135, plus 40 makes 175. Hold 3000 × 5% = 150. That leaves 3000 − 175 − 150 = 2675. Payout is in USD, so nothing else comes off. The held 150 follows after 60 days, 2825 in total, before bank fees.'));
+  x(L('Cách tính, bằng cent: 3000 × 4.5% = 135, cộng 40 thành 175. Giữ lại 3000 × 5% = 150. Còn 3000 − 175 − 150 = 2675. Trả bằng USD nên không trừ gì thêm. Ở kỳ trả sau 60 ngày, trả nốt 150, tổng cộng 2825, trước phí ngân hàng.',
+    'Working, in cents: 3000 × 4.5% = 135, plus 40 makes 175. Hold 3000 × 5% = 150. That leaves 3000 − 175 − 150 = 2675. Payout is in USD, so nothing else comes off. The held 150 follows at the next payout after 60 days, 2825 in total, before bank fees.'));
   list(p.notes);
   x(`**${L('Máy tính', 'Calculator')}**`); list([p.fPrice, `${p.fTax}: ${names(p.taxes)}`, `${p.fFx}: ${names(p.fx)}`, `${L('Lỗi', 'Error')}: ${p.bad}`]);
   h(t.cmp.h); x(t.cmp.asof);

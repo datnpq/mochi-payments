@@ -14,7 +14,7 @@ This Merchant Agreement (the "**Agreement**") is between **Mochi Payments Inc.**
 | Structure | Vendor supplies each unit to Mochi; Mochi resells it to the Buyer in Mochi's own name | Sections 2 and 3 |
 | Mochi Fee | 4.5% + US$0.40 per successful Transaction, on the total charged including tax | Section 8.2 |
 | FX Spread | 0.8% or 1.0% over mid-market, on payout conversion only | Section 8.5 |
-| Payouts | Weekly, US$50 minimum, after a 7-day pending period | Section 9 |
+| Payouts | Monthly, US$50 minimum, after a 7-day pending period | Section 9 |
 | Rolling Reserve | 5% for 60 days (Standard) or 10% for 90 days (Elevated) | Section 10 and Schedule 3 |
 | Chargeback Fee | US$15 per Chargeback, win or lose | Section 12.3 |
 | Chargeback Ratio | 0.50% or more: remediation. Over 0.75% with at least 5 Chargebacks: suspension or termination | Section 12.5 |
@@ -204,7 +204,7 @@ The Dashboard will show the Mid-Market Rate, the FX Spread, and the resulting am
 
 **9.1 Pending period.** The Supplier Price for a Transaction stays pending for 7 days from its Settlement Date.
 
-**9.2 Schedule.** Mochi makes Payouts weekly, of all sums that have left the pending period and are not deferred, held, or set off under this Agreement.
+**9.2 Schedule.** Mochi makes one Payout each calendar month. It covers all sums that, when the Payout is prepared, have left the pending period and are not deferred, held, or set off under this Agreement. Sums that leave the pending period later are included in the next monthly Payout. The Dashboard will show the next Payout date.
 
 **9.3 Minimum.** The minimum Payout is US$50. Smaller balances roll forward. On closure of the account, Mochi pays the remaining balance even if it is below the minimum, once all holds have ended.
 
@@ -224,7 +224,7 @@ The Dashboard will show the Mid-Market Rate, the FX Spread, and the resulting am
 
 **10.3 Changing the level.** Mochi may increase the Reserve level, within the range in Section 10.2, on 5 days' written notice with reasons. It may do so immediately if there is evidence of fraud, a Prohibited Product, a Chargeback Ratio above 0.75%, or an Acquirer or Network instruction concerning Vendor. An increase applies to Transactions after it takes effect. Vendor may ask for a review every 90 days, and Mochi will answer within 10 business days.
 
-**10.4 Release.** The holding period for each Transaction runs from its Settlement Date. When it ends, the deferred amount, less any amount used under Section 10.5, becomes payable in the next weekly Payout. A refund does not accelerate release.
+**10.4 Release.** The holding period for each Transaction runs from its Settlement Date. When it ends, the deferred amount, less any amount used under Section 10.5, becomes payable in the next monthly Payout. A refund does not accelerate release.
 
 **10.5 Use.** Mochi may apply the Reserve only to sums Vendor owes Mochi under this Agreement. Mochi will first use sums otherwise payable to Vendor and then the Reserve, and will show each use in the Dashboard.
 
@@ -608,10 +608,10 @@ A consumer in a country with a 19% VAT rate buys a US$30.00 subscription, priced
 | Mochi Fee | 4.5% × 35.70 = 1.6065, rounded to 1.61; plus 0.40 | 2.01 |
 | **Supplier Price** | 30.00 − 2.01 | **27.99** |
 | Reserve (Standard tier) | 5% × 30.00 | 1.50 |
-| Payable after the 7-day pending period | 27.99 − 1.50 | 26.49 |
-| Payable when the 60-day Reserve period ends | | 1.50 |
+| Payable in the first monthly Payout after the 7-day pending period | 27.99 − 1.50 | 26.49 |
+| Payable in the first monthly Payout after the 60-day Reserve period | | 1.50 |
 
-### Part C. One weekly settlement
+### Part C. One monthly settlement
 
 Vendor has 100 Transactions identical to Part B. Two are refunded in full, and one is charged back. Vendor is in Indonesia and the Payout is made in rupiah, where Mochi offers that currency. Last month's Payouts were below US$10,000, so the FX Spread is 1.0%. The Mid-Market Rate of 16,000 rupiah per US dollar is illustrative. For simplicity, all Transactions have left the pending period, and the refunds and the Chargeback arrive before the Payout.
 
@@ -636,11 +636,11 @@ Vendor has 100 Transactions identical to Part B. Two are refunded in full, and o
 
 **US dollar Payout.** A Vendor paid in US dollars, including a Vendor in Vietnam under Section 9.7, has no conversion and no FX Spread. It would receive US$2,544.00, before any bank charges.
 
-**Later release.** If nothing further is set off, the US$150.00 Reserve becomes payable 60 days after the Settlement Dates and is converted at the rate on that day.
+**Later release.** If nothing further is set off, the US$150.00 Reserve is released 60 days after the Settlement Dates, paid in the next monthly Payout, and converted at the rate for that Payout.
 
 **Check.** Vendor receives US$2,544.00 + US$150.00 = US$2,694.00 before conversion. That equals 97 completed sales × US$30.00 (US$2,910.00), less 100 Mochi Fees (US$201.00), less one Chargeback Fee (US$15.00).
 
-**At the Elevated tier**, the Reserve would be US$300.00, the Payout before conversion US$2,394.00, and the release would follow after 90 days.
+**At the Elevated tier**, the Reserve would be US$300.00, the Payout before conversion US$2,394.00, and the release would follow after 90 days, in the next monthly Payout.
 
 **Chargeback Ratio in this example.** One Chargeback on 100 Transactions is 1.00%. That is above 0.50%, so a warning and remediation plan apply. The termination right in Section 12.5 does not arise, because there were fewer than 5 Chargebacks in the month.
 

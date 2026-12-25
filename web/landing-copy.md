@@ -57,7 +57,7 @@ Lemon Squeezy gợi ý hai hướng: [mở pháp nhân ở nước được hỗ
 
 1. **Chép cửa hàng sang.** Bạn dán API key của Lemon Squeezy. Mochi đọc sản phẩm, variant, mã giảm giá và khách hàng, cho bạn xem lại trước khi tạo.
 2. **Mochi đứng tên bán.** Người mua mua từ Mochi Payments Inc. Tụi mình tính và nộp VAT, GST, sales tax ở những nơi đã đăng ký thuế, xử lý hoàn tiền và chargeback.
-3. **Bạn nhận USD.** Mỗi tuần trả một lần, từ $50 trở lên, sau 7 ngày chờ kể từ lúc tiền về Mochi. Ở Việt Nam, tiền vào tài khoản USD của bạn tại ngân hàng trong nước. Trả bằng IDR và INR đang trong kế hoạch, còn tùy nhà cung cấp và quy định từng nước.
+3. **Bạn nhận USD.** Mỗi tháng trả một lần, từ $50 trở lên, gồm các khoản đã qua 7 ngày chờ kể từ lúc tiền về Mochi. Khoản nào chưa đủ 7 ngày thì sang kỳ tháng sau. Ở Việt Nam, tiền vào tài khoản USD của bạn tại ngân hàng trong nước. Trả bằng IDR và INR đang trong kế hoạch, còn tùy nhà cung cấp và quy định từng nước.
 
 Trước đơn hàng đầu tiên, tụi mình phải có đủ bốn thứ, và chưa thứ nào là chắc chắn: hợp đồng với ngân hàng thanh toán, kho giữ thẻ đạt PCI DSS Level 1, đăng ký thuế ở các thị trường mở bán, và Lemon Squeezy chấp nhận Mochi là nơi nhận dữ liệu thẻ. Xong mục nào, tụi mình email cho danh sách chờ mục đó.
 
@@ -96,11 +96,11 @@ Nhập giá của bạn. Phần giữ lại vẫn là tiền của bạn, chỉ 
 | Giữ lại 5% trong 60 ngày | −$1.50 |
 | Mochi đổi tiền | $0.00 |
 | **Chuyển cho bạn ở kỳ trả tiền** | **$26.75** |
-| Chuyển thêm sau 60 ngày | $1.50 |
+| Chuyển thêm ở kỳ trả sau 60 ngày | $1.50 |
 | Tổng cộng, trước phí ngân hàng | $28.25 |
 | Chi phí trả cho Mochi | $1.75 (5.8%) |
 
-Cách tính, bằng cent: 3000 × 4.5% = 135, cộng 40 thành 175. Giữ lại 3000 × 5% = 150. Còn 3000 − 175 − 150 = 2675. Trả bằng USD nên không trừ gì thêm. Sau 60 ngày trả nốt 150, tổng cộng 2825, trước phí ngân hàng.
+Cách tính, bằng cent: 3000 × 4.5% = 135, cộng 40 thành 175. Giữ lại 3000 × 5% = 150. Còn 3000 − 175 − 150 = 2675. Trả bằng USD nên không trừ gì thêm. Ở kỳ trả sau 60 ngày, trả nốt 150, tổng cộng 2825, trước phí ngân hàng.
 
 - Phí tính trên tổng tiền người mua trả, có cả thuế, và không hoàn lại khi refund hoặc chargeback.
 - Trả bằng USD thì Mochi không đổi tiền và không lấy chênh lệch. Khi bạn bán USD lấy VND, ngân hàng của bạn áp tỷ giá của họ.
@@ -194,7 +194,7 @@ Bạn vẫn tự kê khai và nộp. Mochi chỉ lo thuế trên đơn hàng ở
 
 **Sao phải giữ lại 5%?**
 
-Để có tiền hoàn cho người mua và trả chargeback đến muộn, có khi vài tuần sau khi bán. Sau 60 ngày, phần chưa dùng tới được trả về bạn.
+Để có tiền hoàn cho người mua và trả chargeback đến muộn, có khi vài tuần sau khi bán. Sau 60 ngày, phần chưa dùng tới được trả cho bạn ở kỳ trả tiền kế tiếp.
 
 **Khách được hoàn tiền thế nào?**
 
@@ -339,7 +339,7 @@ Lemon Squeezy suggests two ways out: [form a company in a supported country](htt
 
 1. **Copy your store.** Paste your Lemon Squeezy API key. Mochi reads your products, variants, discount codes and customers, and shows you everything before creating it.
 2. **Mochi is the seller.** Buyers purchase from Mochi Payments Inc. We calculate and pay VAT, GST and sales tax where we’re registered, and handle refunds and chargebacks.
-3. **You’re paid in US dollars.** Payouts go out weekly from $50, after a 7-day wait from settlement. In Vietnam, the money goes to your USD account at a Vietnamese bank. IDR and INR payouts are planned, subject to our provider and local rules.
+3. **You’re paid in US dollars.** Payouts go out once a month from $50, covering sales that settled at least 7 days earlier. Anything newer goes in the next month’s payout. In Vietnam, the money goes to your USD account at a Vietnamese bank. IDR and INR payouts are planned, subject to our provider and local rules.
 
 Before the first sale we need four things, and none of them is certain: a contract with an acquiring bank, a card vault that meets PCI DSS Level 1, tax registrations in the markets we open, and Lemon Squeezy’s agreement to send card data to Mochi. We’ll email the waitlist as each one is done.
 
@@ -378,11 +378,11 @@ Enter your price. The held part is still your money; it just arrives later. Bank
 | Held back, 5% for 60 days | −$1.50 |
 | Conversion by Mochi | $0.00 |
 | **Sent to you at the next payout** | **$26.75** |
-| Sent after 60 days | $1.50 |
+| Sent at the next payout after 60 days | $1.50 |
 | Total, before bank fees | $28.25 |
 | What you pay Mochi | $1.75 (5.8%) |
 
-Working, in cents: 3000 × 4.5% = 135, plus 40 makes 175. Hold 3000 × 5% = 150. That leaves 3000 − 175 − 150 = 2675. Payout is in USD, so nothing else comes off. The held 150 follows after 60 days, 2825 in total, before bank fees.
+Working, in cents: 3000 × 4.5% = 135, plus 40 makes 175. Hold 3000 × 5% = 150. That leaves 3000 − 175 − 150 = 2675. Payout is in USD, so nothing else comes off. The held 150 follows at the next payout after 60 days, 2825 in total, before bank fees.
 
 - The fee is charged on everything the buyer pays, tax included, and isn’t returned on a refund or chargeback.
 - On USD payouts Mochi converts nothing and takes no spread. If you sell the dollars for VND, your bank applies its own rate.
@@ -476,7 +476,7 @@ You still file and pay your own. Mochi only handles tax on the sale in the buyer
 
 **Why hold back 5%?**
 
-To cover refunds and chargebacks that arrive late, sometimes weeks after the sale. After 60 days, whatever hasn’t been used is paid to you.
+To cover refunds and chargebacks that arrive late, sometimes weeks after the sale. After 60 days, whatever hasn’t been used goes out with your next payout.
 
 **How do refunds work for my customers?**
 
