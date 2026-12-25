@@ -57,7 +57,7 @@ Lemon Squeezy gợi ý hai hướng: [mở pháp nhân ở nước được hỗ
 
 1. **Chép cửa hàng sang.** Bạn dán API key của Lemon Squeezy. Mochi đọc sản phẩm, variant, mã giảm giá và khách hàng, cho bạn xem lại trước khi tạo.
 2. **Mochi đứng tên bán.** Người mua mua từ Mochi Payments Inc. Tụi mình tính và nộp VAT, GST, sales tax ở những nơi đã đăng ký thuế, xử lý hoàn tiền và chargeback.
-3. **Bạn nhận USD.** Mỗi tháng trả một lần, từ $50 trở lên, gồm các khoản đã qua 7 ngày chờ kể từ lúc tiền về Mochi. Khoản nào chưa đủ 7 ngày thì sang kỳ tháng sau. Ở Việt Nam, tiền vào tài khoản USD của bạn tại ngân hàng trong nước. Trả bằng IDR và INR đang trong kế hoạch, còn tùy nhà cung cấp và quy định từng nước.
+3. **Bạn nhận USD.** Mochi chuyển tiền vào ngày 10 hàng tháng, từ $50 trở lên, gồm các khoản đã qua 7 ngày chờ kể từ lúc tiền về Mochi. Trúng ngày ngân hàng Mỹ nghỉ thì chuyển vào ngày làm việc kế tiếp. Khoản nào chưa đủ 7 ngày thì sang kỳ tháng sau. Ở Việt Nam, tiền vào tài khoản USD của bạn tại ngân hàng trong nước. Trả bằng IDR và INR đang trong kế hoạch, còn tùy nhà cung cấp và quy định từng nước.
 
 Trước đơn hàng đầu tiên, tụi mình phải có đủ bốn thứ, và chưa thứ nào là chắc chắn: hợp đồng với ngân hàng thanh toán, kho giữ thẻ đạt PCI DSS Level 1, đăng ký thuế ở các thị trường mở bán, và Lemon Squeezy chấp nhận Mochi là nơi nhận dữ liệu thẻ. Xong mục nào, tụi mình email cho danh sách chờ mục đó.
 
@@ -339,7 +339,7 @@ Lemon Squeezy suggests two ways out: [form a company in a supported country](htt
 
 1. **Copy your store.** Paste your Lemon Squeezy API key. Mochi reads your products, variants, discount codes and customers, and shows you everything before creating it.
 2. **Mochi is the seller.** Buyers purchase from Mochi Payments Inc. We calculate and pay VAT, GST and sales tax where we’re registered, and handle refunds and chargebacks.
-3. **You’re paid in US dollars.** Payouts go out once a month from $50, covering sales that settled at least 7 days earlier. Anything newer goes in the next month’s payout. In Vietnam, the money goes to your USD account at a Vietnamese bank. IDR and INR payouts are planned, subject to our provider and local rules.
+3. **You’re paid in US dollars.** We send payouts on the 10th of each month, from $50, covering sales that settled at least 7 days earlier. If US banks are closed that day, we send on the next business day. Anything newer goes in the next month’s payout. In Vietnam, the money goes to your USD account at a Vietnamese bank. IDR and INR payouts are planned, subject to our provider and local rules.
 
 Before the first sale we need four things, and none of them is certain: a contract with an acquiring bank, a card vault that meets PCI DSS Level 1, tax registrations in the markets we open, and Lemon Squeezy’s agreement to send card data to Mochi. We’ll email the waitlist as each one is done.
 

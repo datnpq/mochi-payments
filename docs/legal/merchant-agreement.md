@@ -14,7 +14,7 @@ This Merchant Agreement (the "**Agreement**") is between **Mochi Payments Inc.**
 | Structure | Vendor supplies each unit to Mochi; Mochi resells it to the Buyer in Mochi's own name | Sections 2 and 3 |
 | Mochi Fee | 4.5% + US$0.40 per successful Transaction, on the total charged including tax | Section 8.2 |
 | FX Spread | 0.8% or 1.0% over mid-market, on payout conversion only | Section 8.5 |
-| Payouts | Monthly, US$50 minimum, after a 7-day pending period | Section 9 |
+| Payouts | Monthly, on the 10th, US$50 minimum, after a 7-day pending period | Section 9 |
 | Rolling Reserve | 5% for 60 days (Standard) or 10% for 90 days (Elevated) | Section 10 and Schedule 3 |
 | Chargeback Fee | US$15 per Chargeback, win or lose | Section 12.3 |
 | Chargeback Ratio | 0.50% or more: remediation. Over 0.75% with at least 5 Chargebacks: suspension or termination | Section 12.5 |
@@ -204,7 +204,7 @@ The Dashboard will show the Mid-Market Rate, the FX Spread, and the resulting am
 
 **9.1 Pending period.** The Supplier Price for a Transaction stays pending for 7 days from its Settlement Date.
 
-**9.2 Schedule.** Mochi makes one Payout each calendar month. It covers all sums that, when the Payout is prepared, have left the pending period and are not deferred, held, or set off under this Agreement. Sums that leave the pending period later are included in the next monthly Payout. The Dashboard will show the next Payout date.
+**9.2 Schedule.** Mochi sends one Payout each calendar month, on the 10th. If banks in New York are closed on the 10th, Mochi sends it on the next day they are open. The Payout covers all sums that, at 00:00 UTC on the 10th, have left the pending period and are not deferred, held, or set off under this Agreement. Sums that leave the pending period later are included in the next monthly Payout. The date on which the money reaches Vendor's account depends on the banks, as stated in Section 9.6.
 
 **9.3 Minimum.** The minimum Payout is US$50. Smaller balances roll forward. On closure of the account, Mochi pays the remaining balance even if it is below the minimum, once all holds have ended.
 
